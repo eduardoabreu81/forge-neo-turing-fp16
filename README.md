@@ -38,6 +38,8 @@ Faster generation on GPUs without bfloat16 (RTX 20 series, Titan RTX, GTX 16 and
 
 From v0.1.0: models that Forge Neo would run in float32 on GPUs without bfloat16 (RTX 20, Titan RTX, GTX 16 and older) run in float16 instead - MOSS-Image INT8 on an RTX 2070 went from 33 to 16 seconds a picture.
 
+Full version history: [Changelog](https://github.com/eduardoabreu81/forge-neo-turing-fp16/wiki/Changelog) on the wiki.
+
 ---
 
 ## 🎯 What It Does
